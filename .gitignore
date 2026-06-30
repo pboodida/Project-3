@@ -1,0 +1,6 @@
+Project-2/
+checkpoints/
+.venv/
+__pycache__/
+*.pyc/
+*.pt
